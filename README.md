@@ -1,3 +1,7 @@
+![bounty](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22.svg)
+![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/kilo666aaa/makefun-cat-innocent/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/kilo666aaa/makefun-cat-innocent/reward.svg)
+
 # makefun-cat-innocent
 
 make.fun bounty entry: The Cat Clearly Did Not Knock Over That Mug
